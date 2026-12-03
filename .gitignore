@@ -1,1 +1,9 @@
+<<<<<<< HEAD
 
+=======
+﻿__pycache__/
+*.py[cod]
+.env
+venv/
+.venv/
+>>>>>>> ab8bebf (Add .gitignore and project files)
